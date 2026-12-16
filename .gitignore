@@ -1,0 +1,11 @@
+# Built by PyInstaller
+build/
+dist/
+package/
+*.spec
+__pycache__/
+
+# Temporary / settings files written by ARGOS while running
+*.npy
+*.pkl
+corrections.csv
