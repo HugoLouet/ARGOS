@@ -1235,8 +1235,15 @@ class MainClassQuantiMap(QWidget):
             self._add_legend()
 
             self.shift_timer = None
-            self.shift_interval = 50
+            self.shift_delay = 400      # ms before a held button starts repeating
+            self.shift_interval = 120   # ms between repeats (a redraw takes ~100 ms)
             self.active = None          # (attribute, direction) while a button is held
+
+            # Connected BEFORE the buttons are created so that it runs before
+            # their own handlers: clears a mouse grab left over by a release
+            # that never arrived (otherwise 'Another Axes already grabs mouse
+            # input' and every click is sent to the old button)
+            self.fig.canvas.mpl_connect('button_press_event', self._clear_stale_grab)
 
             # One row per control: '<'  label  '>'
             self.buttons = []
@@ -1265,6 +1272,9 @@ class MainClassQuantiMap(QWidget):
             # Holding a button down shifts continuously
             self.fig.canvas.mpl_connect('button_press_event', self.on_button_press)
             self.fig.canvas.mpl_connect('button_release_event', self.on_button_release)
+            # Mouse leaving the window or the window closing: stop repeating
+            self.fig.canvas.mpl_connect('figure_leave_event', self.on_button_release)
+            self.fig.canvas.mpl_connect('close_event', self.on_button_release)
 
             # Same colours as the 'Close' buttons of the application
             ax_button_close = self.fig.add_axes(
@@ -1389,26 +1399,55 @@ class MainClassQuantiMap(QWidget):
                     self.start_shift_timer()
                     return
 
-        def on_button_release(self, event):
+        def on_button_release(self, event=None):
             self.active = None
             self.stop_shift_timer()
 
+        def _clear_stale_grab(self, event):
+            """Release a mouse grab whose release event was lost."""
+            self.on_button_release()
+            canvas = self.fig.canvas
+            grabber = getattr(canvas, 'mouse_grabber', None)
+            if grabber is not None:
+                canvas.release_mouse(grabber)
+
         def start_shift_timer(self):
-            if self.shift_timer is None:
-                self.shift_timer = self.fig.canvas.new_timer(
-                    interval=self.shift_interval,
-                    callbacks=[(self.shift_loop, (), {})]
-                )
-                self.shift_timer.start()
+            self.stop_shift_timer()
+            # Single-shot first tick after a delay (a simple click is already
+            # handled by on_clicked), then regular repeats
+            self.shift_timer = self.fig.canvas.new_timer(
+                interval=self.shift_delay,
+                callbacks=[(self.shift_loop, (), {})]
+            )
+            self.shift_timer.start()
 
         def stop_shift_timer(self):
             if self.shift_timer is not None:
                 self.shift_timer.stop()
                 self.shift_timer = None
 
+        @staticmethod
+        def _mouse_is_down():
+            """True if a mouse button is physically held (Qt), else assume yes."""
+            try:
+                from PyQt5.QtWidgets import QApplication
+                return QApplication.mouseButtons() != Qt.NoButton
+            except Exception:
+                return True
+
         def shift_loop(self):
-            if self.active is not None:
+            # Safety net: the release event can be lost (redraw lag, release
+            # outside the window...) -> stop instead of shifting forever
+            if self.active is None or not self._mouse_is_down():
+                self.on_button_release()
+                return
+            if self.shift_timer is not None and self.shift_timer.interval != self.shift_interval:
+                self.shift_timer.interval = self.shift_interval
+            try:
                 self.shift(*self.active)
+            except Exception:
+                self.on_button_release()
+                raise
 
         # navigation
         def keep_plotting(self):
