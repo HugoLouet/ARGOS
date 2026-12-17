@@ -2,6 +2,9 @@
 """
 Build ARGOS with PyInstaller — Windows, macOS and Linux.
 
+The ARGOS source code is in the src/ folder; this script stays at the
+root of the repository and writes build/, dist/ and package/ here.
+
 Usage (from this folder, in the Python environment that runs ARGOS):
     python build.py                 build for the current system
     python build.py --console       keep a console window (debugging)
@@ -25,10 +28,12 @@ import sys
 import tarfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.join(HERE, "src")          # ARGOS modules + logo
 NAME = "ARGOS"
-ICON = "ARGOS_logo.ico"
+ICON = os.path.join(SRC, "ARGOS_logo.ico")
+LOGO_PNG = os.path.join(SRC, "ARGOS_logo.png")
 
-# Files of this folder that are not ARGOS modules
+# Files of the src folder that are not ARGOS modules
 NOT_MODULES = {"build", "check_libs"}
 
 # Installed in the environment but not used by ARGOS. PyInstaller refuses
@@ -57,10 +62,10 @@ def system_label():
 
 
 def local_modules():
-    """Every ARGOS .py module of this folder (imported inside functions,
-    so PyInstaller is told about them explicitly)."""
+    """Every ARGOS .py module of the src folder (imported inside
+    functions, so PyInstaller is told about them explicitly)."""
     names = []
-    for path in sorted(glob.glob(os.path.join(HERE, "*.py"))):
+    for path in sorted(glob.glob(os.path.join(SRC, "*.py"))):
         name = os.path.splitext(os.path.basename(path))[0]
         if name not in NOT_MODULES and name != NAME:
             names.append(name)
@@ -79,10 +84,15 @@ def pyinstaller_args(onedir, console):
         "--noconfirm", "--clean", mode,
         "--console" if console else "--windowed",
         "--name", NAME,
+        # build/dist stay at the root of the repository, not in src/
+        "--distpath", os.path.join(HERE, "dist"),
+        "--workpath", os.path.join(HERE, "build"),
+        "--specpath", os.path.join(HERE, "build"),
+        "--paths", SRC,
         "--add-data", f"{ICON}{sep}.",
     ]
-    if os.path.exists(os.path.join(HERE, "ARGOS_logo.png")):
-        args += ["--add-data", f"ARGOS_logo.png{sep}."]
+    if os.path.exists(LOGO_PNG):
+        args += ["--add-data", f"{LOGO_PNG}{sep}."]
     if not sys.platform.startswith("linux"):
         args += ["--icon", ICON]       # .ico converted to .icns on macOS
     if is_mac:
@@ -93,7 +103,7 @@ def pyinstaller_args(onedir, console):
     for module in EXCLUDES:
         args += ["--exclude-module", module]
 
-    args.append("ARGOS.py")
+    args.append(os.path.join(SRC, "ARGOS.py"))
     return args
 
 
@@ -131,6 +141,8 @@ def main():
                         help="make a .zip / .tar.gz in package/")
     opts = parser.parse_args()
 
+    if not os.path.exists(os.path.join(SRC, "ARGOS.py")):
+        sys.exit(f"ARGOS.py not found in {SRC}: the code must be in src/")
     os.chdir(HERE)
     args = pyinstaller_args(opts.onedir, opts.console)
     print("Building for:", system_label())

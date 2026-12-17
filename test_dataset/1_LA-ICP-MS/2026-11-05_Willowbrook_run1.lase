@@ -1,0 +1,270 @@
+[Scans]
+Header=Scan Type,Description,Selected,Lock Edit,Vertex Count,Vertex List,Preablation Settings,Ablation Settings,Data
+Scan1=Line,"STD-WOOD-A - line_1",0,0,2,"4000.00,2000.00,20150.00;7000.00,2000.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,2000,20150;Spot0.Pass1.Time.Start=2026/11/05 09:11:00.602;Spot0.Pass1.Time.LaserOn=2026/11/05 09:11:00.602;Spot1.Pass1.Position.End=7000,2000,20210;Spot1.Pass1.Time.End=2026/11/05 09:11:30.602;Spot1.Pass1.Time.LaserOff=2026/11/05 09:11:30.602;ExpectedLaseTime=30.0;ScanLength=3000.0"
+Scan2=Line,"STD-WOOD-A - line_2",0,0,2,"4000.00,2050.00,20150.00;7000.00,2050.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,2050,20150;Spot0.Pass1.Time.Start=2026/11/05 09:12:30.602;Spot0.Pass1.Time.LaserOn=2026/11/05 09:12:30.602;Spot1.Pass1.Position.End=7000,2050,20210;Spot1.Pass1.Time.End=2026/11/05 09:13:00.602;Spot1.Pass1.Time.LaserOff=2026/11/05 09:13:00.602;ExpectedLaseTime=30.0;ScanLength=3000.0"
+Scan3=Line,"QC-PLANT-B - line_1",0,0,2,"4000.00,14000.00,20150.00;7000.00,14000.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,14000,20150;Spot0.Pass1.Time.Start=2026/11/05 09:14:00.602;Spot0.Pass1.Time.LaserOn=2026/11/05 09:14:00.602;Spot1.Pass1.Position.End=7000,14000,20210;Spot1.Pass1.Time.End=2026/11/05 09:14:30.602;Spot1.Pass1.Time.LaserOff=2026/11/05 09:14:30.602;ExpectedLaseTime=30.0;ScanLength=3000.0"
+Scan4=Line,"QC-PLANT-B - line_2",0,0,2,"4000.00,14050.00,20150.00;7000.00,14050.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,14050,20150;Spot0.Pass1.Time.Start=2026/11/05 09:15:30.602;Spot0.Pass1.Time.LaserOn=2026/11/05 09:15:30.602;Spot1.Pass1.Position.End=7000,14050,20210;Spot1.Pass1.Time.End=2026/11/05 09:16:00.602;Spot1.Pass1.Time.LaserOff=2026/11/05 09:16:00.602;ExpectedLaseTime=30.0;ScanLength=3000.0"
+Scan5=Line,"1-2_north_part_1 - line_1",0,0,2,"4000.00,26000.00,20150.00;56840.00,26000.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,26000,20150;Spot0.Pass1.Time.Start=2026/11/05 09:17:00.602;Spot0.Pass1.Time.LaserOn=2026/11/05 09:17:00.602;Spot1.Pass1.Position.End=56840,26000,20210;Spot1.Pass1.Time.End=2026/11/05 09:25:49.002;Spot1.Pass1.Time.LaserOff=2026/11/05 09:25:49.002;ExpectedLaseTime=528.4;ScanLength=52840.0"
+Scan6=Line,"1-2_north_part_1 - line_2",0,0,2,"4000.00,26050.00,20150.00;56840.00,26050.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,26050,20150;Spot0.Pass1.Time.Start=2026/11/05 09:26:49.002;Spot0.Pass1.Time.LaserOn=2026/11/05 09:26:49.002;Spot1.Pass1.Position.End=56840,26050,20210;Spot1.Pass1.Time.End=2026/11/05 09:35:37.402;Spot1.Pass1.Time.LaserOff=2026/11/05 09:35:37.402;ExpectedLaseTime=528.4;ScanLength=52840.0"
+Scan7=Line,"1-2_north_part_1 - line_3",0,0,2,"4000.00,26100.00,20150.00;56840.00,26100.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,26100,20150;Spot0.Pass1.Time.Start=2026/11/05 09:36:37.402;Spot0.Pass1.Time.LaserOn=2026/11/05 09:36:37.402;Spot1.Pass1.Position.End=56840,26100,20210;Spot1.Pass1.Time.End=2026/11/05 09:45:25.802;Spot1.Pass1.Time.LaserOff=2026/11/05 09:45:25.802;ExpectedLaseTime=528.4;ScanLength=52840.0"
+Scan8=Line,"1-2_north_part_1 - line_4",0,0,2,"4000.00,26150.00,20150.00;56840.00,26150.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,26150,20150;Spot0.Pass1.Time.Start=2026/11/05 09:46:25.802;Spot0.Pass1.Time.LaserOn=2026/11/05 09:46:25.802;Spot1.Pass1.Position.End=56840,26150,20210;Spot1.Pass1.Time.End=2026/11/05 09:55:14.202;Spot1.Pass1.Time.LaserOff=2026/11/05 09:55:14.202;ExpectedLaseTime=528.4;ScanLength=52840.0"
+Scan9=Line,"1-2_north_part_1 - line_5",0,0,2,"4000.00,26200.00,20150.00;56840.00,26200.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,26200,20150;Spot0.Pass1.Time.Start=2026/11/05 09:56:14.202;Spot0.Pass1.Time.LaserOn=2026/11/05 09:56:14.202;Spot1.Pass1.Position.End=56840,26200,20210;Spot1.Pass1.Time.End=2026/11/05 10:05:02.602;Spot1.Pass1.Time.LaserOff=2026/11/05 10:05:02.602;ExpectedLaseTime=528.4;ScanLength=52840.0"
+Scan10=Line,"1-2_north_part_2 - line_1",0,0,2,"4000.00,38000.00,20150.00;52770.00,38000.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,38000,20150;Spot0.Pass1.Time.Start=2026/11/05 10:06:02.602;Spot0.Pass1.Time.LaserOn=2026/11/05 10:06:02.602;Spot1.Pass1.Position.End=52770,38000,20210;Spot1.Pass1.Time.End=2026/11/05 10:14:10.302;Spot1.Pass1.Time.LaserOff=2026/11/05 10:14:10.302;ExpectedLaseTime=487.7;ScanLength=48770.0"
+Scan11=Line,"1-2_north_part_2 - line_2",0,0,2,"4000.00,38050.00,20150.00;52770.00,38050.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,38050,20150;Spot0.Pass1.Time.Start=2026/11/05 10:15:10.302;Spot0.Pass1.Time.LaserOn=2026/11/05 10:15:10.302;Spot1.Pass1.Position.End=52770,38050,20210;Spot1.Pass1.Time.End=2026/11/05 10:23:18.002;Spot1.Pass1.Time.LaserOff=2026/11/05 10:23:18.002;ExpectedLaseTime=487.7;ScanLength=48770.0"
+Scan12=Line,"1-2_north_part_2 - line_3",0,0,2,"4000.00,38100.00,20150.00;52770.00,38100.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,38100,20150;Spot0.Pass1.Time.Start=2026/11/05 10:24:18.002;Spot0.Pass1.Time.LaserOn=2026/11/05 10:24:18.002;Spot1.Pass1.Position.End=52770,38100,20210;Spot1.Pass1.Time.End=2026/11/05 10:32:25.702;Spot1.Pass1.Time.LaserOff=2026/11/05 10:32:25.702;ExpectedLaseTime=487.7;ScanLength=48770.0"
+Scan13=Line,"1-2_north_part_2 - line_4",0,0,2,"4000.00,38150.00,20150.00;52770.00,38150.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,38150,20150;Spot0.Pass1.Time.Start=2026/11/05 10:33:25.702;Spot0.Pass1.Time.LaserOn=2026/11/05 10:33:25.702;Spot1.Pass1.Position.End=52770,38150,20210;Spot1.Pass1.Time.End=2026/11/05 10:41:33.402;Spot1.Pass1.Time.LaserOff=2026/11/05 10:41:33.402;ExpectedLaseTime=487.7;ScanLength=48770.0"
+Scan14=Line,"1-2_north_part_2 - line_5",0,0,2,"4000.00,38200.00,20150.00;52770.00,38200.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,38200,20150;Spot0.Pass1.Time.Start=2026/11/05 10:42:33.402;Spot0.Pass1.Time.LaserOn=2026/11/05 10:42:33.402;Spot1.Pass1.Position.End=52770,38200,20210;Spot1.Pass1.Time.End=2026/11/05 10:50:41.102;Spot1.Pass1.Time.LaserOff=2026/11/05 10:50:41.102;ExpectedLaseTime=487.7;ScanLength=48770.0"
+Scan15=Line,"STD-WOOD-A - line_3",0,0,2,"4000.00,2100.00,20150.00;7000.00,2100.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,2100,20150;Spot0.Pass1.Time.Start=2026/11/05 10:51:41.102;Spot0.Pass1.Time.LaserOn=2026/11/05 10:51:41.102;Spot1.Pass1.Position.End=7000,2100,20210;Spot1.Pass1.Time.End=2026/11/05 10:52:11.102;Spot1.Pass1.Time.LaserOff=2026/11/05 10:52:11.102;ExpectedLaseTime=30.0;ScanLength=3000.0"
+Scan16=Line,"STD-WOOD-A - line_4",0,0,2,"4000.00,2150.00,20150.00;7000.00,2150.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,2150,20150;Spot0.Pass1.Time.Start=2026/11/05 10:53:11.102;Spot0.Pass1.Time.LaserOn=2026/11/05 10:53:11.102;Spot1.Pass1.Position.End=7000,2150,20210;Spot1.Pass1.Time.End=2026/11/05 10:53:41.102;Spot1.Pass1.Time.LaserOff=2026/11/05 10:53:41.102;ExpectedLaseTime=30.0;ScanLength=3000.0"
+Scan17=Line,"QC-PLANT-B - line_3",0,0,2,"4000.00,14100.00,20150.00;7000.00,14100.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,14100,20150;Spot0.Pass1.Time.Start=2026/11/05 10:54:41.102;Spot0.Pass1.Time.LaserOn=2026/11/05 10:54:41.102;Spot1.Pass1.Position.End=7000,14100,20210;Spot1.Pass1.Time.End=2026/11/05 10:55:11.102;Spot1.Pass1.Time.LaserOff=2026/11/05 10:55:11.102;ExpectedLaseTime=30.0;ScanLength=3000.0"
+Scan18=Line,"QC-PLANT-B - line_4",0,0,2,"4000.00,14150.00,20150.00;7000.00,14150.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,14150,20150;Spot0.Pass1.Time.Start=2026/11/05 10:56:11.102;Spot0.Pass1.Time.LaserOn=2026/11/05 10:56:11.102;Spot1.Pass1.Position.End=7000,14150,20210;Spot1.Pass1.Time.End=2026/11/05 10:56:41.102;Spot1.Pass1.Time.LaserOff=2026/11/05 10:56:41.102;ExpectedLaseTime=30.0;ScanLength=3000.0"
+Scan19=Line,"1-2_south - line_1",0,0,2,"4000.00,50000.00,20150.00;121530.00,50000.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,50000,20150;Spot0.Pass1.Time.Start=2026/11/05 10:57:41.102;Spot0.Pass1.Time.LaserOn=2026/11/05 10:57:41.102;Spot1.Pass1.Position.End=121530,50000,20210;Spot1.Pass1.Time.End=2026/11/05 11:17:16.402;Spot1.Pass1.Time.LaserOff=2026/11/05 11:17:16.402;ExpectedLaseTime=1175.3;ScanLength=117530.0"
+Scan20=Line,"1-2_south - line_2",0,0,2,"4000.00,50050.00,20150.00;121530.00,50050.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,50050,20150;Spot0.Pass1.Time.Start=2026/11/05 11:18:16.402;Spot0.Pass1.Time.LaserOn=2026/11/05 11:18:16.402;Spot1.Pass1.Position.End=121530,50050,20210;Spot1.Pass1.Time.End=2026/11/05 11:37:51.702;Spot1.Pass1.Time.LaserOff=2026/11/05 11:37:51.702;ExpectedLaseTime=1175.3;ScanLength=117530.0"
+Scan21=Line,"1-2_south - line_3",0,0,2,"4000.00,50100.00,20150.00;121530.00,50100.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,50100,20150;Spot0.Pass1.Time.Start=2026/11/05 11:38:51.702;Spot0.Pass1.Time.LaserOn=2026/11/05 11:38:51.702;Spot1.Pass1.Position.End=121530,50100,20210;Spot1.Pass1.Time.End=2026/11/05 11:58:27.002;Spot1.Pass1.Time.LaserOff=2026/11/05 11:58:27.002;ExpectedLaseTime=1175.3;ScanLength=117530.0"
+Scan22=Line,"1-2_south - line_4",0,0,2,"4000.00,50150.00,20150.00;121530.00,50150.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,50150,20150;Spot0.Pass1.Time.Start=2026/11/05 11:59:27.002;Spot0.Pass1.Time.LaserOn=2026/11/05 11:59:27.002;Spot1.Pass1.Position.End=121530,50150,20210;Spot1.Pass1.Time.End=2026/11/05 12:19:02.302;Spot1.Pass1.Time.LaserOff=2026/11/05 12:19:02.302;ExpectedLaseTime=1175.3;ScanLength=117530.0"
+Scan23=Line,"1-2_south - line_5",0,0,2,"4000.00,50200.00,20150.00;121530.00,50200.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,50200,20150;Spot0.Pass1.Time.Start=2026/11/05 12:20:02.302;Spot0.Pass1.Time.LaserOn=2026/11/05 12:20:02.302;Spot1.Pass1.Position.End=121530,50200,20210;Spot1.Pass1.Time.End=2026/11/05 12:39:37.602;Spot1.Pass1.Time.LaserOff=2026/11/05 12:39:37.602;ExpectedLaseTime=1175.3;ScanLength=117530.0"
+Scan24=Line,"STD-WOOD-A - line_5",0,0,2,"4000.00,2200.00,20150.00;7000.00,2200.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,2200,20150;Spot0.Pass1.Time.Start=2026/11/05 12:40:37.602;Spot0.Pass1.Time.LaserOn=2026/11/05 12:40:37.602;Spot1.Pass1.Position.End=7000,2200,20210;Spot1.Pass1.Time.End=2026/11/05 12:41:07.602;Spot1.Pass1.Time.LaserOff=2026/11/05 12:41:07.602;ExpectedLaseTime=30.0;ScanLength=3000.0"
+Scan25=Line,"STD-WOOD-A - line_6",0,0,2,"4000.00,2250.00,20150.00;7000.00,2250.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,2250,20150;Spot0.Pass1.Time.Start=2026/11/05 12:42:07.602;Spot0.Pass1.Time.LaserOn=2026/11/05 12:42:07.602;Spot1.Pass1.Position.End=7000,2250,20210;Spot1.Pass1.Time.End=2026/11/05 12:42:37.602;Spot1.Pass1.Time.LaserOff=2026/11/05 12:42:37.602;ExpectedLaseTime=30.0;ScanLength=3000.0"
+Scan26=Line,"QC-PLANT-B - line_5",0,0,2,"4000.00,14200.00,20150.00;7000.00,14200.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,14200,20150;Spot0.Pass1.Time.Start=2026/11/05 12:43:37.602;Spot0.Pass1.Time.LaserOn=2026/11/05 12:43:37.602;Spot1.Pass1.Position.End=7000,14200,20210;Spot1.Pass1.Time.End=2026/11/05 12:44:07.602;Spot1.Pass1.Time.LaserOff=2026/11/05 12:44:07.602;ExpectedLaseTime=30.0;ScanLength=3000.0"
+Scan27=Line,"QC-PLANT-B - line_6",0,0,2,"4000.00,14250.00,20150.00;7000.00,14250.00,20210.00","Dosage=1;DwellTime=1.00;LineSpacing=100.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=10.00;ScanSpeed=50.00;PassEnabled=0;ShotCount=5;SpotSpacing=100.00;Laser.SpotSize=135µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","Dosage=1;DwellTime=0.00;LineSpacing=0.00;Laser.Output=100.00;Laser.Fluence=9.95;LineScanMode=1;PassCount=1;Laser.RepRate=20.00;ScanSpeed=100.00;PassEnabled=1;ShotCount=0;SpotSpacing=0.00;Laser.SpotSize=50µm Circle;Laser.SpotRotation=0.00;ZDepth=0.00","SpotCount=2;Spot0.Pass1.Position.Start=4000,14250,20150;Spot0.Pass1.Time.Start=2026/11/05 12:45:07.602;Spot0.Pass1.Time.LaserOn=2026/11/05 12:45:07.602;Spot1.Pass1.Position.End=7000,14250,20210;Spot1.Pass1.Time.End=2026/11/05 12:45:37.602;Spot1.Pass1.Time.LaserOff=2026/11/05 12:45:37.602;ExpectedLaseTime=30.0;ScanLength=3000.0"
+[GasControl:OutputIndex]
+Bypass=1
+Purge=2
+BeamPurge=3
+EvacMotor=0
+EvacValve=4
+[GasControl:Bypass]
+Valve0=0
+Valve1=0
+FlowController0.Start=0
+FlowController0.End=0.2
+FlowController0.RampTime=300
+FlowController1.Start=0
+FlowController1.End=0.05
+FlowController1.RampTime=300
+[GasControl:Online]
+Valve0=1
+Valve1=1
+FlowController0.Start=0
+FlowController0.End=0.2
+FlowController0.RampTime=300
+FlowController1.Start=0
+FlowController1.End=0.05
+FlowController1.RampTime=300
+[GasControl:Purge]
+Valve0=1
+Valve1=0
+FlowController0.Start=0
+FlowController0.End=0.25
+FlowController0.RampTime=10
+FlowController1.Start=0
+FlowController1.End=0
+FlowController1.RampTime=10
+[GasControl:Evacuate]
+Valve0=0
+Valve1=0
+FlowController0.Start=0
+FlowController0.End=1
+FlowController0.RampTime=2
+FlowController1.Start=0
+FlowController1.End=1
+FlowController1.RampTime=2
+[GasControl:Argon Only]
+Valve0=0
+Valve1=1
+FlowController0.Start=0
+FlowController0.End=0
+FlowController0.RampTime=0
+FlowController1.Start=0
+FlowController1.End=0
+FlowController1.RampTime=0
+[GasControl:eQC]
+Valve0=0
+Valve1=1
+FlowController0.Start=0
+FlowController0.End=0
+FlowController0.RampTime=0
+FlowController1.Start=0
+FlowController1.End=0
+FlowController1.RampTime=0
+[GasControl:StageBrake]
+Valve0=0
+Valve1=1
+FlowController0.Start=0
+FlowController0.End=0
+FlowController0.RampTime=0
+FlowController1.Start=0
+FlowController1.End=0
+FlowController1.RampTime=0
+[GasControl:IRMS]
+Valve0=0
+Valve1=0
+FlowController0.Start=0
+FlowController0.End=0
+FlowController0.RampTime=0
+FlowController1.Start=0
+FlowController1.End=0
+FlowController1.RampTime=0
+[GasControl:PurgeEnd]
+FlowController0.Start=0
+FlowController0.End=0
+FlowController0.RampTime=0
+FlowController1.Start=0
+FlowController1.End=0
+FlowController1.RampTime=0
+[GasControl:EvacuateEnd]
+FlowController0.Start=0
+FlowController0.End=0
+FlowController0.RampTime=0
+FlowController1.Start=0
+FlowController1.End=0
+FlowController1.RampTime=0
+[GasControl:GasSettings]
+ControlEnabled=0
+HighPressureLimit=19
+LowPressureLimit=7
+BackfillPressure=14
+EvacCycles=5
+EvacPressure=9
+EvacMFCIndex=1
+EvacTime=15
+PurgeTimeout=60
+ModeAfterEvac=2
+[Events:All]
+ShutDownFlows=1
+PreAblateSequence=2
+[Events:Pass0.EachSpot]
+DoSpotActions=0
+WarmupBetweenScans=0
+[Events:Pass0.Event0]
+ChangeGas=0
+ClearTrig=0
+SetTrig=0
+WaitForTrig=0
+CaptureImage=0
+DelayMs=0
+GasMode=1
+TrigOutDelay=0
+RepeatDelayMs=0
+IterationStepZ=0
+LaserWarmupTime=0
+[Events:Pass0.Event1]
+ChangeGas=0
+ClearTrig=0
+SetTrig=0
+WaitForTrig=0
+CaptureImage=0
+DelayMs=0
+GasMode=1
+TrigOutDelay=0
+RepeatDelayMs=0
+IterationStepZ=0
+LaserWarmupTime=0
+[Events:Pass0.Event2]
+ChangeGas=0
+ClearTrig=0
+SetTrig=0
+WaitForTrig=0
+CaptureImage=0
+DelayMs=0
+GasMode=1
+TrigOutDelay=0
+RepeatDelayMs=0
+IterationStepZ=0
+LaserWarmupTime=0
+[Events:Pass0.Event3]
+ChangeGas=0
+ClearTrig=0
+SetTrig=0
+WaitForTrig=0
+CaptureImage=0
+DelayMs=5000
+GasMode=1
+TrigOutDelay=0
+RepeatDelayMs=0
+IterationStepZ=0
+LaserWarmupTime=0
+[Events:Pass0.Event4]
+ChangeGas=0
+ClearTrig=0
+SetTrig=0
+WaitForTrig=0
+CaptureImage=0
+DelayMs=0
+GasMode=1
+TrigOutDelay=0
+RepeatDelayMs=0
+IterationStepZ=0
+LaserWarmupTime=0
+[Events:Pass1.EachSpot]
+DoSpotActions=0
+WarmupBetweenScans=0
+[Events:Pass1.Event0]
+ChangeGas=0
+ClearTrig=0
+SetTrig=1
+WaitForTrig=0
+CaptureImage=0
+DelayMs=0
+GasMode=1
+TrigOutDelay=0
+RepeatDelayMs=0
+IterationStepZ=0
+LaserWarmupTime=0
+[Events:Pass1.Event1]
+ChangeGas=0
+ClearTrig=0
+SetTrig=0
+WaitForTrig=0
+CaptureImage=0
+DelayMs=30000
+GasMode=1
+TrigOutDelay=0
+RepeatDelayMs=0
+IterationStepZ=0
+LaserWarmupTime=0
+[Events:Pass1.Event2]
+ChangeGas=0
+ClearTrig=0
+SetTrig=0
+WaitForTrig=0
+CaptureImage=0
+DelayMs=0
+GasMode=1
+TrigOutDelay=0
+RepeatDelayMs=0
+IterationStepZ=0
+LaserWarmupTime=0
+[Events:Pass1.Event3]
+ChangeGas=0
+ClearTrig=0
+SetTrig=0
+WaitForTrig=0
+CaptureImage=0
+DelayMs=30000
+GasMode=1
+TrigOutDelay=0
+RepeatDelayMs=0
+IterationStepZ=0
+LaserWarmupTime=0
+[Events:Pass1.Event4]
+ChangeGas=0
+ClearTrig=1
+SetTrig=0
+WaitForTrig=0
+CaptureImage=0
+DelayMs=0
+GasMode=1
+TrigOutDelay=0
+RepeatDelayMs=0
+IterationStepZ=0
+LaserWarmupTime=0
+[Laser.ExperimentSettings]
+StabilityMode=1
+HighVoltage=1160
+EnergySetpoint=4
+[SystemInfo]
+SystemType=Excite
+SerialNumber=000000
+Version=2.4.9110.61447
+WindowsVersion=Windows 10 (Version 10.0.0) 64-bit
