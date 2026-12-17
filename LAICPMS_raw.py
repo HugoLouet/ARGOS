@@ -526,7 +526,13 @@ class MainClassRawMap(QWidget):
             self.lines = [plt.axvline(x=line, color='r') for line in Times_lines]
 
             self.shift_timer = None
-            self.shift_interval = 50
+            self.shift_delay = 400      # ms before a held button starts repeating
+            self.shift_interval = 120   # ms between repeats
+            # Connected BEFORE the buttons: clears a mouse grab left over by
+            # a lost release ('Another Axes already grabs mouse input')
+            self.fig.canvas.mpl_connect('button_press_event', self._clear_stale_grab)
+            self.fig.canvas.mpl_connect('figure_leave_event', self.on_button_release)
+            self.fig.canvas.mpl_connect('close_event', self.on_button_release)
             self.shift_direction = 0
             self.shift_type = 0
             self.is_shifting = False
@@ -627,26 +633,50 @@ class MainClassRawMap(QWidget):
                     self.is_shifting = True
                     self.start_shift_timer()
 
-        def on_button_release(self, event):
+        def on_button_release(self, event=None):
             self.is_shifting = False
             self.stop_shift_timer()
 
+        def _clear_stale_grab(self, event):
+            """Release a mouse grab whose release event was lost."""
+            self.on_button_release()
+            canvas = self.fig.canvas
+            grabber = getattr(canvas, 'mouse_grabber', None)
+            if grabber is not None:
+                canvas.release_mouse(grabber)
+
         def start_shift_timer(self):
-            if self.shift_timer is None:
-                self.shift_timer = self.fig.canvas.new_timer(
-                    interval=self.shift_interval,
-                    callbacks=[(self.shift_loop, (), {})]
-                )
-                self.shift_timer.start()
+            self.stop_shift_timer()
+            # First repeat after a delay (a simple click is handled by
+            # on_clicked), then regular repeats
+            self.shift_timer = self.fig.canvas.new_timer(
+                interval=self.shift_delay,
+                callbacks=[(self.shift_loop, (), {})]
+            )
+            self.shift_timer.start()
 
         def stop_shift_timer(self):
             if self.shift_timer is not None:
                 self.shift_timer.stop()
                 self.shift_timer = None
 
+        @staticmethod
+        def _mouse_is_down():
+            """True if a mouse button is physically held (Qt), else assume yes."""
+            try:
+                from PyQt5.QtWidgets import QApplication
+                from PyQt5.QtCore import Qt
+                return QApplication.mouseButtons() != Qt.NoButton
+            except Exception:
+                return True
+
         def shift_loop(self):
-            if not self.is_shifting:
+            # Safety net: stop if the release event was lost
+            if not self.is_shifting or not self._mouse_is_down():
+                self.on_button_release()
                 return
+            if self.shift_timer is not None and self.shift_timer.interval != self.shift_interval:
+                self.shift_timer.interval = self.shift_interval
             if self.shift_type == 0:
                 if self.shift_direction == -1:
                     self.shift_start_lines_left(None)
@@ -669,7 +699,7 @@ class MainClassRawMap(QWidget):
                 new_lines[i] -= self.step_2
                 self.lines[i].set_xdata([new_lines[i]])
             self.Times_lines = new_lines
-            self.fig.canvas.draw()
+            self.fig.canvas.draw_idle()
 
         def shift_start_lines_right(self, event):
             new_lines = self.Times_lines.copy()
@@ -677,7 +707,7 @@ class MainClassRawMap(QWidget):
                 new_lines[i] += self.step_2
                 self.lines[i].set_xdata([new_lines[i]])
             self.Times_lines = new_lines
-            self.fig.canvas.draw()
+            self.fig.canvas.draw_idle()
 
         def shift_end_lines_left(self, event):
             new_lines = self.Times_lines.copy()
@@ -685,7 +715,7 @@ class MainClassRawMap(QWidget):
                 new_lines[i] -= self.step_2
                 self.lines[i].set_xdata([new_lines[i]])
             self.Times_lines = new_lines
-            self.fig.canvas.draw()
+            self.fig.canvas.draw_idle()
 
         def shift_end_lines_right(self, event):
             new_lines = self.Times_lines.copy()
@@ -693,7 +723,7 @@ class MainClassRawMap(QWidget):
                 new_lines[i] += self.step_2
                 self.lines[i].set_xdata([new_lines[i]])
             self.Times_lines = new_lines
-            self.fig.canvas.draw()
+            self.fig.canvas.draw_idle()
 
         def scroll(self, event):
             if event.button == 'up':
