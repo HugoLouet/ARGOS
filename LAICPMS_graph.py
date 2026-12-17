@@ -583,6 +583,9 @@ class Graph_plotting(QDialog):
         
         for i in range(nbr_element):
             self.data_2 = self.quanti_sample_dict[self.line_name].copy()
+            # integer counts (cps) cannot hold log values: work in float
+            self.data_2 = self.data_2.astype(
+                {c: float for c in self.data_2.columns[1:]}, errors='ignore')
             self.data_2.iloc[:, 1:] = self.data_2.iloc[:, 1:].replace(0, 0.0001)
             self.data_2.iloc[:, 1:] = np.log10(self.data_2.iloc[:, 1:])
             element_index = self.data_2.columns.get_loc(self.element_name[i])
