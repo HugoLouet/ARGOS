@@ -14,7 +14,7 @@ It handles three analytical techniques:
 ARGOS is written in Python with a PyQt5 interface. Ready-to-use programs are
 built for Windows, macOS and Linux, so Python is not needed to run it.
 
-**User manual:** [ARGOS User Manuel (PDF)](ARGOS%20User%20Manuel.pdf)
+**User manual:** [ARGOS User Manuel (PDF)](ARGOS%20User%20Manual.pdf)
 explains how to use every module, step by step.
 
 ---
