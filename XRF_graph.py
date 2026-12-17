@@ -747,6 +747,9 @@ class Graph_plotting(QDialog):
 
         if self.mode == 'excel':
             self.data_2 = self.quanti_sample_dict[self.sample_key].copy()
+            # integer counts (cps) cannot hold log values: work in float
+            self.data_2 = self.data_2.astype(
+                {c: float for c in self.data_2.columns[1:]}, errors='ignore')
             self.data_2.iloc[:, 1:] = \
                 self.data_2.iloc[:, 1:].replace(0, 0.0001)
             self.data_2.iloc[:, 1:] = np.log10(self.data_2.iloc[:, 1:])
@@ -767,6 +770,9 @@ class Graph_plotting(QDialog):
         else:
             for sample_key in self.sample_keys:
                 self.data_2 = self.quanti_sample_dict[sample_key].copy()
+                # integer counts (cps) cannot hold log values: work in float
+                self.data_2 = self.data_2.astype(
+                    {c: float for c in self.data_2.columns[1:]}, errors='ignore')
                 self.data_2.iloc[:, 1:] = \
                     self.data_2.iloc[:, 1:].replace(0, 0.0001)
                 self.data_2.iloc[:, 1:] = np.log10(self.data_2.iloc[:, 1:])
