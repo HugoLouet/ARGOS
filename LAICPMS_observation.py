@@ -18,7 +18,8 @@ import sys
 
 from PyQt5.QtWidgets import (
     QApplication, QDialog, QPushButton, QLabel, QWidget,
-    QFileDialog, QLineEdit, QVBoxLayout, QHBoxLayout, QDesktopWidget
+    QFileDialog, QLineEdit, QVBoxLayout, QHBoxLayout, QDesktopWidget,
+    QMessageBox
 )
 
 from LAICPMS_map import Map_plotting
@@ -49,24 +50,36 @@ class ProcessData(QDialog):
     def __init__(self):
         super().__init__()
 
+        self.user_choices = None
+
         # Step 1: Load quantified data from a .npy file
         self.all_data_dict_quanti = ProcessData.data_selection_2()
+        if not self.all_data_dict_quanti:
+            return                      # file dialog cancelled
 
         # Step 2: Ask the user for the sample name
-        self.app = QApplication(sys.argv)
         self.window = ProcessData.SampleNameDialog()
         self.window.exec_()
         self.sample_name = self.window.sample_name
-
-
+        if self.sample_name is None:
+            return                      # name dialog cancelled
 
         # Step 4: Filter data matching the sample name
+        # (case-insensitive; an empty name keeps every line)
         self.quanti_sample = []
         self.quanti_sample_dict = {}
+        wanted = self.sample_name.strip().lower()
         for key in self.all_data_dict_quanti:
-            if self.sample_name in key:
+            if wanted in key.lower():
                 self.quanti_sample.append(self.all_data_dict_quanti[key])
                 self.quanti_sample_dict[key] = self.all_data_dict_quanti[key]
+        if not self.quanti_sample_dict:
+            QMessageBox.warning(
+                self, "Sample not found",
+                f"No line of this file matches '{self.sample_name}'.\n"
+                "Available lines:\n" + "\n".join(list(self.all_data_dict_quanti)[:15])
+            )
+            return
 
         # Step 5: Save temporary files for downstream modules
         np.save('quanti_sample_temporaire_ICP.npy',
@@ -79,6 +92,13 @@ class ProcessData(QDialog):
         self.user_choices = ProcessData.UserChoicesObservation()
         self.user_choices.show()
         self.user_choices.exec_()
+
+    # ARGOS calls exec_() on this object after __init__: everything already
+    # happened in __init__, so do not open an extra empty window.
+    def exec_(self):
+        return 0
+
+    exec = exec_
 
 
     @staticmethod
@@ -100,6 +120,8 @@ class ProcessData(QDialog):
             "",
             "NPY file (*.npy)"
         )
+        if not file_path:
+            return None
         data = np.load(file_path, allow_pickle=True).item()
 
         return data
