@@ -119,13 +119,13 @@ class Save_data_XRF(QWidget):
         data_XRF_quanti : dict, optional
             {name: DataFrame}, with the merged cores already added by
             XRF_quantification (XRF_merge.add_merged_parts). If omitted,
-            the temporary file ``quanti_sample_temporaire_XRF.npy`` is read
+            the temporary file ``quanti_sample_temp_XRF.npy`` is read
             as it is (parts only, no merged cores).
         """
         super().__init__()
         if data_XRF_quanti is None:
             data_XRF_quanti = np.load(
-                'quanti_sample_temporaire_XRF.npy', allow_pickle=True
+                'quanti_sample_temp_XRF.npy', allow_pickle=True
             ).item()
         self.data_XRF_quanti = data_XRF_quanti
 

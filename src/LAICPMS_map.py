@@ -204,11 +204,11 @@ class Map_plotting(QDialog):
 
         # Load quantified sample data from temporary file
         quanti_sample_dict = np.load(
-            'quanti_sample_dict_temporaire_ICP.npy',
+            'quanti_sample_dict_temp_ICP.npy',
             allow_pickle=True
         ).tolist()
         quanti_sample = list(quanti_sample_dict.values())
-        speed_data = np.load('speed_data_temporaire.npy')
+        speed_data = np.load('speed_data_temp.npy')
 
         self.quanti_sample = quanti_sample
         self.quanti_sample_dict = quanti_sample_dict

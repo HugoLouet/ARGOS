@@ -82,10 +82,10 @@ class ProcessData(QDialog):
             return
 
         # Step 5: Save temporary files for downstream modules
-        np.save('quanti_sample_temporaire_ICP.npy',
+        np.save('quanti_sample_temp_ICP.npy',
                 np.array(self.quanti_sample, dtype=object),
                 allow_pickle=True)
-        np.save('quanti_sample_dict_temporaire_ICP.npy',
+        np.save('quanti_sample_dict_temp_ICP.npy',
                 self.quanti_sample_dict, allow_pickle=True)
 
         # Step 6: Launch the user-choice menu

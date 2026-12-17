@@ -1538,9 +1538,9 @@ class MainClassQuantiMap(QWidget):
                     if name in key:
                         self.LOD_sample[key] = self.LOD[key]
 
-            np.save('quanti_sample_temporaire_ICP.npy', np.array(self.quanti_sample, dtype=object), allow_pickle=True)
-            np.save('quanti_sample_dict_temporaire_ICP.npy', self.quanti_sample_dict, allow_pickle=True)
-            np.save('speed_data_temporaire.npy', speed_data)
+            np.save('quanti_sample_temp_ICP.npy', np.array(self.quanti_sample, dtype=object), allow_pickle=True)
+            np.save('quanti_sample_dict_temp_ICP.npy', self.quanti_sample_dict, allow_pickle=True)
+            np.save('speed_data_temp.npy', speed_data)
 
             return (self.all_data_dict_quanti, self.quanti_sample, self.quanti_sample_dict, self.LOD_sample)
 

@@ -128,7 +128,7 @@ class Graph_plotting(QDialog):
 
         # Load quantified sample data from temporary file
         quanti_sample = np.load(
-            'quanti_sample_temporaire_XRF.npy', allow_pickle=True
+            'quanti_sample_temp_XRF.npy', allow_pickle=True
         ).item()
         self.quanti_sample_dict = quanti_sample
 

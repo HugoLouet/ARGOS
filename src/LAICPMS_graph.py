@@ -207,9 +207,9 @@ class Graph_plotting(QDialog):
         # Load quantified sample data from temporary file
         quanti_sample = []
         quanti_sample.append(
-            next(iter((np.load('quanti_sample_dict_temporaire_ICP.npy',
+            next(iter((np.load('quanti_sample_dict_temp_ICP.npy',
                               allow_pickle=True).item()).values())))
-        quanti_sample_dict = np.load('quanti_sample_dict_temporaire_ICP.npy',
+        quanti_sample_dict = np.load('quanti_sample_dict_temp_ICP.npy',
                                      allow_pickle=True).item()
 
         self.quanti_sample = quanti_sample

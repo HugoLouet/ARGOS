@@ -362,10 +362,10 @@ class MainClassRawMap(QWidget):
                     self.raw_sample_dict[key] = self.all_data_dict[key]
 
         # Step 5: Save temporary files for visualization modules
-        np.save('quanti_sample_temporaire_ICP.npy', np.array(self.raw_sample_list, dtype=object), allow_pickle=True)
-        np.save('quanti_sample_dict_temporaire_ICP.npy', self.raw_sample_dict, allow_pickle=True)
-        np.save('raw_sample_brut_temporaire_ICP.npy', self.all_data_dict_brut, allow_pickle=True)
-        np.save('speed_data_temporaire.npy', self.speed_data)
+        np.save('quanti_sample_temp_ICP.npy', np.array(self.raw_sample_list, dtype=object), allow_pickle=True)
+        np.save('quanti_sample_dict_temp_ICP.npy', self.raw_sample_dict, allow_pickle=True)
+        np.save('raw_sample_temp_ICP.npy', self.all_data_dict_brut, allow_pickle=True)
+        np.save('speed_data_temp.npy', self.speed_data)
 
         # Step 6: Display user choices window
         self.UserChoices = MainClassRawMap.UserChoices(

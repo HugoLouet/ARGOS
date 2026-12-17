@@ -190,7 +190,7 @@ class Map_plotting(QDialog):
 
         # Load quantified sample data from temporary file
         quanti_sample_dict = np.load(
-            'quanti_sample_temporaire_XRF.npy', allow_pickle=True
+            'quanti_sample_temp_XRF.npy', allow_pickle=True
         ).tolist()
         quanti_sample = list(quanti_sample_dict.values())
 

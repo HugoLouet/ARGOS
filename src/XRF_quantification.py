@@ -207,7 +207,7 @@ class XRFData(QDialog):
 
         # Step 4: persist to a temporary .npy file
         np.save(
-            'quanti_sample_temporaire_XRF.npy',
+            'quanti_sample_temp_XRF.npy',
             self.data_XRF_quanti,
             allow_pickle=True
         )
@@ -726,7 +726,7 @@ class XRFData(QDialog):
         def on_button1_clicked(self):
             # Cartography needs several scan lines (line_1, line_2, …):
             # Excel files only hold a single-line profile per sample.
-            data = np.load('quanti_sample_temporaire_XRF.npy',
+            data = np.load('quanti_sample_temp_XRF.npy',
                            allow_pickle=True).item()
             if data and all(df.attrs.get('file_format') == 'excel'
                             for df in data.values()):
@@ -749,7 +749,7 @@ class XRFData(QDialog):
         def on_button3_clicked(self):
             # Multi-part cores are merged here (shared XRF_merge module,
             # same stitching as LA-ICP-MS), then handed to the save dialog
-            data = np.load('quanti_sample_temporaire_XRF.npy',
+            data = np.load('quanti_sample_temp_XRF.npy',
                            allow_pickle=True).item()
             self.save_window = Save_data_XRF(add_merged_parts(data))
             self.save_window.show()
